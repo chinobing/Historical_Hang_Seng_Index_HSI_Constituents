@@ -9,6 +9,6 @@ List of HSI historical constituents from 2026/10/13 to present. CSV format where
 
 ## Latest Changes
 
-Hang Seng Index Constituents Auto Renew at **2026-12-02 10:39:39**
+Hang Seng Index Constituents Auto Renew at **2026-12-06 07:09:08**
 
 No historical variations recorded yet.
